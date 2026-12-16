@@ -1,164 +1,241 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta name="google-site-verification" content="UpAs2V5RreOcm6mR53zrxXVj0L891gqThnpXgPC3O8c" />
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reliquia - Privacy Policy & Termini di Servizio</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: #1DA1F2;
-            margin: 0;
-            padding: 24px 16px;
-            color: #2C2A29;
-            line-height: 1.6;
-        }
-        .notebook {
-            max-width: 800px;
-            margin: 0 auto;
-            background-color: #FDFBF7;
-            border: 2px solid #D6CBB8;
-            border-radius: 14px;
-            padding: 32px 32px 32px 48px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.18);
-            position: relative;
-        }
-        .notebook::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            bottom: 0;
-            left: 32px;
-            width: 2px;
-            background-color: #E57373;
-        }
-        .lang-switch {
-            text-align: right;
-            margin-bottom: 12px;
-        }
-        .lang-btn {
-            background: #1DA1F2;
-            color: white;
-            border: none;
-            padding: 6px 14px;
-            border-radius: 20px;
-            cursor: pointer;
-            font-weight: 600;
-            font-size: 13px;
-            margin-left: 4px;
-        }
-        .lang-btn.inactive {
-            background: #E0D8C8;
-            color: #4A4642;
-        }
-        h1 {
-            color: #1565C0;
-            margin-top: 0;
-            font-size: 28px;
-        }
-        h2 {
-            color: #2E7D32;
-            font-size: 19px;
-            border-bottom: 1px solid #E0D8C8;
-            padding-bottom: 4px;
-            margin-top: 24px;
-        }
-        .badge {
-            display: inline-block;
-            background: #E3F2FD;
-            color: #1565C0;
-            padding: 4px 10px;
-            border-radius: 6px;
-            font-size: 13px;
-            font-weight: 600;
-            margin-bottom: 16px;
-        }
-        .hidden {
-            display: none;
-        }
-        footer {
-            margin-top: 32px;
-            padding-top: 16px;
-            border-top: 1px dashed #D6CBB8;
-            font-size: 13px;
-            color: #6D6862;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reliquia - Privacy Policy &amp; Terms of Service</title>
+  <style>
+    :root {
+      --bg: #EFE8DC;
+      --card: #FCF9F2;
+      --border: #D8CEBE;
+      --primary: #1F4D3A;
+      --accent: #C59237;
+      --badge-bg: #E5EFEA;
+      --text: #1E1B18;
+      --muted: #5C5349;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .card {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 36px;
+      box-shadow: 0 10px 30px rgba(44, 29, 22, 0.10);
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(31, 77, 58, 0.18);
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+    }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: #FFFDF9;
+      color: var(--muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #FFFDF8;
+      border-color: var(--primary);
+    }
+    h1 {
+      font-size: 1.65rem;
+      color: var(--text);
+      margin: 8px 0 14px;
+      line-height: 1.3;
+    }
+    h2 {
+      font-size: 1.08rem;
+      color: var(--primary);
+      margin: 24px 0 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    p, li {
+      font-size: 0.96rem;
+      color: var(--muted);
+    }
+    strong { color: var(--text); }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 8px; }
+    a { color: var(--primary); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .hidden { display: none; }
+    @media (max-width: 600px) {
+      .card { padding: 22px 18px; }
+      h1 { font-size: 1.38rem; }
+    }
+  </style>
 </head>
 <body>
-
-<div class="notebook">
-    <div class="lang-switch">
-        <button id="btn-it" class="lang-btn" onclick="setLang('it')">Italiano</button>
-        <button id="btn-en" class="lang-btn inactive" onclick="setLang('en')">English</button>
+  <main class="card">
+    <div class="topbar">
+      <span id="badge-date" class="badge">Ultimo aggiornamento: Dicembre 2026</span>
+      <div class="lang-switch">
+        <button id="btn-it" class="lang-btn active" onclick="setLang('it')">Italiano</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
     </div>
 
-    <!-- VERSIONE ITALIANA -->
-    <div id="content-it">
-        <span class="badge">Ultimo aggiornamento: Novembre 2026</span>
-        <h1>Reliquia - Informativa sulla Privacy e Termini di Servizio</h1>
-        <p>Benvenuto in <strong>Reliquia - Album Collezioni</strong>. La tutela della tua privacy è al centro del funzionamento dell'applicazione: Reliquia è progettata per funzionare completamente offline e mantenere i tuoi dati esclusivamente sotto il tuo controllo.</p>
+    <!-- ITALIANO -->
+    <section id="content-it">
+      <h1>Reliquia - Informativa sulla Privacy e Termini di Servizio</h1>
+      <p>
+        Benvenuto in <strong>Reliquia - Album Collezioni</strong> (<code>com.reliquia.albumcollezioni</code>).
+        La tutela della tua riservatezza è al centro dell'applicazione: Reliquia è progettata per funzionare
+        <strong>offline</strong> e mantenere tutti i tuoi dati esclusivamente sotto il tuo diretto controllo.
+      </p>
 
-        <h2>1. Raccolta e Archiviazione dei Dati (100% Locale)</h2>
-        <p><strong>Reliquia non raccoglie, non trasmette e non salva alcun dato personale su server esterni o cloud proprietari.</strong> Tutte le informazioni inserite nell'app — inclusi titoli, descrizioni, date, fotografie e coordinate GPS — vengono salvate esclusivamente nella memoria interna privata del tuo dispositivo Android.</p>
+      <h2>1. Raccolta e Archiviazione dei Dati (100% Locale)</h2>
+      <p>
+        <strong>Reliquia non raccoglie, non vende e non trasmette alcun dato personale a server esterni o cloud proprietari.</strong>
+        Tutte le informazioni inserite nell'app — inclusi nomi delle collezioni, titoli, descrizioni, date, fotografie e coordinate GPS —
+        vengono salvate unicamente nella memoria interna privata del tuo dispositivo Android (database locale Room/SQLite).
+        L'app non contiene SDK pubblicitari né sistemi di tracciamento analitico.
+      </p>
 
-        <h2>2. Autorizzazioni del Dispositivo</h2>
-        <ul>
-            <li><strong>Fotocamera:</strong> Utilizzata esclusivamente quando scegli di scattare una foto da associare a un oggetto della tua collezione. Le immagini vengono compresse e salvate localmente sul telefono.</li>
-            <li><strong>Posizione (GPS):</strong> Utilizzata esclusivamente su tua richiesta tramite il pulsante "Aggiungi Posizione" per registrare il luogo del ritrovamento e calcolare la distanza dagli oggetti salvati. I dati di posizione non vengono mai condivisi con terzi.</li>
-            <li><strong>Selettore Foto (Photo Picker):</strong> Utilizzato per permetterti di importare immagini già presenti nella tua galleria senza concedere all'app l'accesso all'intero archivio del dispositivo.</li>
-        </ul>
+      <h2>2. Autorizzazioni del Dispositivo e Metadati</h2>
+      <ul>
+        <li><strong>Fotocamera (CAMERA):</strong> utilizzata esclusivamente su tua azione esplicita per scattare una foto da associare a un oggetto della collezione. Le immagini vengono elaborate e salvate localmente sul telefono.</li>
+        <li><strong>Posizione (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION):</strong> utilizzata esclusivamente su tua richiesta per registrare il luogo di ritrovamento di un oggetto o ordinare gli oggetti per distanza geografica. I dati di posizione non vengono mai condivisi con terzi.</li>
+        <li><strong>Selettore Foto (Android Photo Picker) ed EXIF:</strong> utilizzato per importare singole immagini scelte da te senza richiedere accesso all'intero archivio del dispositivo. Qualora la foto selezionata contenga metadati EXIF (data di scatto o coordinate GPS), l'app li legge localmente solo per precompilare la scheda dell'oggetto.</li>
+      </ul>
 
-        <h2>3. Backup ed Esportazione</h2>
-        <p>L'app offre una funzione manuale per esportare e importare i tuoi album in un archivio <code>.zip</code> locale. La custodia e la destinazione di tale file di backup sono interamente a tua discrezione.</p>
+      <h2>3. Riconoscimento Intelligente On-Device (AI Offline)</h2>
+      <p>
+        La funzione opzionale <strong>"Descrizione Automatica"</strong> analizza la fotografia dell'oggetto (soggetto visivo, tonalità cromatiche e testo stampato tramite OCR)
+        <strong>esclusivamente in locale sul dispositivo</strong> tramite le librerie on-device Google ML Kit distribuite attraverso Google Play Services.
+        Nessuna fotografia delle tue collezioni viene caricata su server esterni per generare le descrizioni.
+      </p>
 
-        <h2>4. Termini di Servizio</h2>
-        <p>L'applicazione è fornita per uso personale di catalogazione e collezionismo. L'utente è l'unico responsabile dei contenuti (testi e immagini) inseriti nei propri album e della creazione di copie di backup periodiche prima di disinstallare l'app o cambiare dispositivo.</p>
+      <h2>4. Backup (.zip), Esportazione PDF e Cancellazione Dati</h2>
+      <p>
+        L'app consente di esportare manualmente i tuoi album in un archivio di backup <code>.zip</code> o in un catalogo stampabile <code>.pdf</code>.
+        Tali file vengono generati localmente sul dispositivo e salvati o condivisi solo nella destinazione scelta da te.
+        Puoi eliminare in qualsiasi momento singoli oggetti o intere collezioni (incluse le relative foto locali) direttamente dall'app, oppure rimuovere tutti i dati disinstallando l'applicazione.
+      </p>
 
-        <h2>5. Contatti</h2>
-        <p>Per qualsiasi domanda riguardante la privacy o il funzionamento di Reliquia, puoi contattare lo sviluppatore all'indirizzo email: <strong>u6188452831@id.gle</strong></p>
-    </div>
+      <h2>5. Termini di Servizio</h2>
+      <p>
+        L'applicazione è fornita per uso personale di catalogazione e collezionismo. L'utente è l'unico titolare e responsabile dei contenuti
+        (testi e immagini) inseriti nei propri album e della conservazione periodica dei propri file di backup prima di cambiare dispositivo o disinstallare l'app.
+      </p>
 
-    <!-- VERSIONE INGLESE -->
-    <div id="content-en" class="hidden">
-        <span class="badge">Last updated: November 2026</span>
-        <h1>Reliquia - Privacy Policy &amp; Terms of Service</h1>
-        <p>Welcome to <strong>Reliquia - Album Collezioni</strong>. Your privacy is fundamental to how the app works: Reliquia is designed to operate completely offline and keep your data exclusively under your control.</p>
+      <h2>6. Contatti</h2>
+      <p>
+        Per qualsiasi domanda riguardante la privacy o il supporto tecnico di Reliquia, puoi contattare lo sviluppatore all'indirizzo email:
+        <a href="mailto:u6188452831@id.gle">u6188452831@id.gle</a>
+      </p>
+    </section>
 
-        <h2>1. Data Collection &amp; Storage (100% Local)</h2>
-        <p><strong>Reliquia does not collect, transmit, or store any personal data on external servers or proprietary clouds.</strong> All information entered into the app — including titles, descriptions, dates, photographs, and GPS coordinates — is stored exclusively within the private internal storage of your Android device.</p>
+    <!-- ENGLISH -->
+    <section id="content-en" class="hidden">
+      <h1>Reliquia - Privacy Policy &amp; Terms of Service</h1>
+      <p>
+        Welcome to <strong>Reliquia - Collection Albums</strong> (<code>com.reliquia.albumcollezioni</code>).
+        Protecting your privacy is at the core of the application: Reliquia is designed to work
+        <strong>offline</strong> and keep all your data strictly under your own control.
+      </p>
 
-        <h2>2. Device Permissions</h2>
-        <ul>
-            <li><strong>Camera:</strong> Used solely when you choose to take a photo to attach to a collectible item. Images are compressed and saved locally on your phone.</li>
-            <li><strong>Location (GPS):</strong> Used solely at your explicit request via the "Add Location" button to record the discovery spot and calculate distances to saved items. Location data is never shared with third parties.</li>
-            <li><strong>Android Photo Picker:</strong> Used to let you select existing images from your gallery without granting the app broad access to your device storage.</li>
-        </ul>
+      <h2>1. Data Collection and Storage (100% Local)</h2>
+      <p>
+        <strong>Reliquia does not collect, sell, or transmit any personal data to external servers or proprietary clouds.</strong>
+        All information entered into the app — including collection names, titles, descriptions, dates, photographs, and GPS coordinates —
+        is stored solely in the private internal storage of your Android device (local Room/SQLite database).
+        The app contains no advertising SDKs and no remote analytics tracking.
+      </p>
 
-        <h2>3. Backup &amp; Export</h2>
-        <p>The app provides a manual feature to export and import your albums as a local <code>.zip</code> archive. The storage and destination of this backup file are entirely under your control.</p>
+      <h2>2. Device Permissions and Metadata</h2>
+      <ul>
+        <li><strong>Camera (CAMERA):</strong> used solely upon your explicit action to capture a photo for a collectible item. Photos are processed and stored locally on your device.</li>
+        <li><strong>Location (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION):</strong> used solely upon your request to record an item's discovery location or sort saved items by geographic distance. Location data is never shared with third parties.</li>
+        <li><strong>Android Photo Picker &amp; EXIF:</strong> used to import individual images you select without granting broad storage access. If a selected image contains EXIF metadata (capture date or GPS coordinates), the app reads it locally solely to pre-fill the item card.</li>
+      </ul>
 
-        <h2>4. Terms of Service</h2>
-        <p>The application is provided for personal cataloging and collecting purposes. You are solely responsible for the content (texts and images) saved in your albums and for creating regular backups before uninstalling the app or switching devices.</p>
+      <h2>3. On-Device Smart Recognition (Offline AI)</h2>
+      <p>
+        The optional <strong>"Auto Description"</strong> feature analyzes the item's photo (visual labels, color palette, and printed text via OCR)
+        <strong>exclusively locally on your device</strong> using on-device Google ML Kit modules delivered via Google Play Services.
+        Your collection photos are never uploaded to external servers to generate descriptions.
+      </p>
 
-        <h2>5. Contact</h2>
-        <p>For any questions regarding privacy or Reliquia, please contact the developer at: <strong>u6188452831@id.gle</strong></p>
-    </div>
+      <h2>4. Backups (.zip), PDF Export, and Data Deletion</h2>
+      <p>
+        The app lets you manually export your albums as a local <code>.zip</code> backup archive or a printable <code>.pdf</code> catalog.
+        These files are generated locally on your device and saved or shared solely where you choose.
+        You can delete individual items or entire collections (including their local photo files) inside the app at any time, or remove all local data by uninstalling the app.
+      </p>
 
-    <footer>
-        &copy; 2026 Reliquia - Album Collezioni. All rights reserved.
+      <h2>5. Terms of Service</h2>
+      <p>
+        The application is provided for personal cataloging and collecting purposes. Users are solely responsible for the content
+        (text and images) added to their albums and for creating periodic backup copies before switching devices or uninstalling the app.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        For any questions regarding privacy or technical support for Reliquia, please contact the developer at:
+        <a href="mailto:u6188452831@id.gle">u6188452831@id.gle</a>
+      </p>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 Reliquia - Album Collezioni. All rights reserved.
     </footer>
-</div>
+  </main>
 
-<script>
+  <script>
     function setLang(lang) {
-        document.getElementById('content-it').classList.toggle('hidden', lang !== 'it');
-        document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
-        document.getElementById('btn-it').classList.toggle('inactive', lang !== 'it');
-        document.getElementById('btn-en').classList.toggle('inactive', lang !== 'en');
+      var isEn = (lang === 'en');
+      document.documentElement.lang = isEn ? 'en' : 'it';
+      document.getElementById('content-it').classList.toggle('hidden', isEn);
+      document.getElementById('content-en').classList.toggle('hidden', !isEn);
+      document.getElementById('btn-it').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+      document.getElementById('badge-date').textContent = isEn
+        ? 'Last updated: December 2026'
+        : 'Ultimo aggiornamento: Dicembre 2026';
     }
-</script>
-
+  </script>
 </body>
 </html>
